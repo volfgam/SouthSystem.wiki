@@ -1,8 +1,8 @@
-Exercício desenvolvido com:
-HTML
-CSS
-JavaScript
-Google Books APIs
-JQuery
-Vue.js
-Bootstrap
+Exercício desenvolvido com:<br>
+HTML<br>
+CSS<br>
+JavaScript<br>
+Google Books APIs<br>
+JQuery<br>
+Vue.js<br>
+Bootstrap<br>
